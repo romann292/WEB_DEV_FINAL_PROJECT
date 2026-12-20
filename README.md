@@ -9,16 +9,16 @@ This repository contains the complete implementation for **Member 4 (Roman)** ac
 
 | Component | Specification Reference | Implementation Location |
 | :--- | :--- | :--- |
-| **Database Tables (12 tables)** | Deliverable 2 Section 5.1 (ERD), Table 15 | [db.js](file:///c:/Users/GM%20Computer/Desktop/5%20semester/WEB%20DEV/PROJECT/src/data/db.js) |
-| **Inventory & Stock Transactions with Row Locking** | US-24, US-25, UC-21, Figure 41 (Data flow of stock) | [inventory.repository.js](file:///c:/Users/GM%20Computer/Desktop/5%20semester/WEB%20DEV/PROJECT/src/repositories/inventory.repository.js) |
-| **Low-Stock Alerts & Auto-Notifications** | US-25, UC-21 | [inventory.service.js](file:///c:/Users/GM%20Computer/Desktop/5%20semester/WEB%20DEV/PROJECT/src/services/inventory.service.js) |
-| **Parts Requisitions & Approval Lifecycle** | US-21, US-26, UC-18, UC-22, SEQ-05, AD-07 | [requisition.repository.js](file:///c:/Users/GM%20Computer/Desktop/5%20semester/WEB%20DEV/PROJECT/src/repositories/requisition.repository.js) |
-| **Products, Categories & Compatibility Fitment** | US-27, US-29, UC-23, UC-25 | [product.repository.js](file:///c:/Users/GM%20Computer/Desktop/5%20semester/WEB%20DEV/PROJECT/src/repositories/product.repository.js) |
-| **Shopping Cart Management** | US-30, UC-26 | [cart.repository.js](file:///c:/Users/GM%20Computer/Desktop/5%20semester/WEB%20DEV/PROJECT/src/repositories/cart.repository.js), [cart.service.js](file:///c:/Users/GM%20Computer/Desktop/5%20semester/WEB%20DEV/PROJECT/src/services/cart.service.js) |
-| **Checkout & Web Orders with Stock Reservation** | US-31, UC-27, SEQ-06, AD-05 | [order.repository.js](file:///c:/Users/GM%20Computer/Desktop/5%20semester/WEB%20DEV/PROJECT/src/repositories/order.repository.js), [order.service.js](file:///c:/Users/GM%20Computer/Desktop/5%20semester/WEB%20DEV/PROJECT/src/services/order.service.js) |
+| **Database Tables (12 tables)** | Deliverable 2 Section 5.1 (ERD), Table 15 | [db.js](src/data/db.js) |
+| **Inventory & Stock Transactions with Row Locking** | US-24, US-25, UC-21, Figure 41 (Data flow of stock) | [inventory.repository.js](src/repositories/inventory.repository.js) |
+| **Low-Stock Alerts & Auto-Notifications** | US-25, UC-21 | [inventory.service.js](src/services/inventory.service.js) |
+| **Parts Requisitions & Approval Lifecycle** | US-21, US-26, UC-18, UC-22, SEQ-05, AD-07 | [requisition.repository.js](src/repositories/requisition.repository.js) |
+| **Products, Categories & Compatibility Fitment** | US-27, US-29, UC-23, UC-25 | [product.repository.js](src/repositories/product.repository.js) |
+| **Shopping Cart Management** | US-30, UC-26 | [cart.repository.js](src/repositories/cart.repository.js), [cart.service.js](src/services/cart.service.js) |
+| **Checkout & Web Orders with Stock Reservation** | US-31, UC-27, SEQ-06, AD-05 | [order.repository.js](src/repositories/order.repository.js), [order.service.js](src/services/order.service.js) |
 | **Web Order Fulfilment State Machine** | US-28, UC-24, Table 69 (States) | `Placed` &rarr; `Packed` &rarr; `Dispatched` &rarr; `Delivered` (or `Cancelled`) |
-| **Inventory & Store Manager Dashboard** | UC-35, Table 21 | [inventory.html](file:///c:/Users/GM%20Computer/Desktop/5%20semester/WEB%20DEV/PROJECT/public/inventory.html) |
-| **Customer E-Commerce Storefront UI** | UC-25 to UC-28 | [index.html](file:///c:/Users/GM%20Computer/Desktop/5%20semester/WEB%20DEV/PROJECT/public/index.html) |
+| **Inventory & Store Manager Dashboard** | UC-35, Table 21 | [inventory.html](public/inventory.html) |
+| **Customer E-Commerce Storefront UI** | UC-25 to UC-28 | [index.html](public/index.html) |
 
 ---
 
